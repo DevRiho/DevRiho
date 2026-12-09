@@ -14,10 +14,10 @@ export function Intro() {
       <div className="row intro-content wide">
         <div className="column">
           <div className="text-pretitle with-line">Hi, I'm Timothy</div>
-          <h1 className="text-huge-title">
-            Full-Stack Web Developer, <br />
-            Specializing in MERN Stack <br />
-          </h1>
+          <h1 className="text-huge-title">Software Developer</h1>
+          <p className="intro-subtitle">
+            Building scalable, functional web applications with the MERN stack.
+          </p>
         </div>
 
         <ul className="intro-social">

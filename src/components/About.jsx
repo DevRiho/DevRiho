@@ -1,6 +1,104 @@
 import React from 'react';
 import { useViewAnimate } from '../hooks/useViewAnimate';
 
+const expertiseCategories = [
+  {
+    title: 'Frontend Development',
+    description:
+      'React.js, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3, responsive interfaces, reusable components.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="14" rx="2" />
+        <path d="M8 20h8" />
+        <path d="M12 18v2" />
+      </svg>
+    ),
+  },
+  {
+    title: 'Backend Development',
+    description:
+      'Node.js, Express.js, RESTful APIs, server-side logic, MVC architecture.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="6" rx="1.5" />
+        <rect x="3" y="14" width="18" height="6" rx="1.5" />
+        <path d="M7 7h.01" />
+        <path d="M7 17h.01" />
+      </svg>
+    ),
+  },
+  {
+    title: 'Database Management',
+    description:
+      'MongoDB, Mongoose, database schemas, CRUD operations, data management.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <ellipse cx="12" cy="6" rx="8" ry="3" />
+        <path d="M4 6v6c0 1.66 3.58 3 8 3s8-1.34 8-3V6" />
+        <path d="M4 12v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" />
+      </svg>
+    ),
+  },
+  {
+    title: 'Authentication & Security',
+    description:
+      'JWT, access and refresh tokens, bcrypt, protected routes, middleware, role-based access control (RBAC).',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" />
+        <path d="M9.5 12l1.8 1.8 3.7-3.8" />
+      </svg>
+    ),
+  },
+  {
+    title: 'Full-Stack Development',
+    description:
+      'End-to-end MERN applications, frontend-backend integration, dashboards, e-commerce platforms, business management systems.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M12 3L3 8l9 5 9-5-9-5z" />
+        <path d="M3 12l9 5 9-5" />
+        <path d="M3 16l9 5 9-5" />
+      </svg>
+    ),
+  },
+  {
+    title: 'API Integration',
+    description:
+      'Third-party APIs, payment gateways, external services, asynchronous operations.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M9 17H7a5 5 0 0 1 0-10h2" />
+        <path d="M15 7h2a5 5 0 0 1 0 10h-2" />
+        <path d="M8 12h8" />
+      </svg>
+    ),
+  },
+  {
+    title: 'Software Architecture',
+    description:
+      'Modular code structure, separation of concerns, reusable components, maintainable application architecture.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1" />
+        <rect x="14" y="3" width="7" height="7" rx="1" />
+        <rect x="14" y="14" width="7" height="7" rx="1" />
+        <rect x="3" y="14" width="7" height="7" rx="1" />
+      </svg>
+    ),
+  },
+  {
+    title: 'Development Tools & Deployment',
+    description:
+      'Git, GitHub, Postman, Vercel, Netlify, Render.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l-5.6 5.6a1.5 1.5 0 0 0 2.1 2.1l5.6-5.6a4 4 0 0 0 5.4-5.4l-2.2 2.2-2.1-2.1 2.2-2.2z" />
+      </svg>
+    ),
+  },
+];
+
 export function About() {
   const infoRef = useViewAnimate();
   const expertiseRef = useViewAnimate();
@@ -26,10 +124,14 @@ export function About() {
               About
             </h2>
             <p className="attention-getter" data-animate-el>
-              I’m Abejoye Timothy, a Full-Stack Web Developer specializing in the MERN stack (MongoDB, Express.js, React, Node.js). With one year of experience, I build scalable and efficient web applications, from dynamic front-end interfaces to secure backends. I’m passionate about creating innovative solutions, staying updated with tech trends, and collaborating with clients to bring their ideas to life.
+              I'm a Software Developer passionate about designing and building scalable, reliable, and user-focused applications. I specialize in JavaScript and the MERN stack, working across frontend and backend development to turn complex ideas into practical digital solutions.
+            </p>
+            <p className="attention-getter" data-animate-el>
+              I enjoy solving problems, exploring new technologies, and building software that makes a meaningful impact.
             </p>
             <a
-              href="https://drive.google.com/file/d/1QcDt__TzUEk7Y6IgQ8GupH8oiZ5lJ_B4/view?usp=drive_link"
+              href="/ABEJOYE_TIMOTHY_OLUWASOMIJI_CV.pdf"
+              download="ABEJOYE_TIMOTHY_OLUWASOMIJI_CV.pdf"
               className="btn btn--medium u-fullwidth"
               data-animate-el
               target="_blank"
@@ -48,17 +150,17 @@ export function About() {
             Expertise
           </h2>
 
-          <ul className="skills-list" data-animate-el>
-            <li>Building modern, dynamic, and responsive user interfaces using React.js, JavaScript, Tailwind CSS, and HTML/CSS.</li>
-            <li>Developing scalable RESTful APIs and backend services using Node.js and Express.js.</li>
-            <li>Designing, managing, and optimizing MongoDB databases using Mongoose.</li>
-            <li>Implementing secure authentication and authorization systems using JWT, bcrypt, middleware, and role-based access control (RBAC).</li>
-            <li>Building full-stack MERN applications, including e-commerce platforms, dashboards, and web management systems.</li>
-            <li>Integrating third-party APIs, payment gateways, and external services into web applications.</li>
-            <li>Structuring reusable React components and maintaining clean, maintainable application architecture.</li>
-            <li>Managing source code, version control, and project collaboration using Git and GitHub.</li>
-            <li>Testing, debugging, and deploying web applications using Postman, Vercel, and Render.</li>
-          </ul>
+          <div className="expertise-grid" data-animate-el>
+            {expertiseCategories.map((category) => (
+              <article className="expertise-card" key={category.title}>
+                <div className="expertise-card__header">
+                  <span className="expertise-card__icon">{category.icon}</span>
+                  <h3 className="expertise-card__title">{category.title}</h3>
+                </div>
+                <p className="expertise-card__desc">{category.description}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </div>
 
@@ -74,11 +176,11 @@ export function About() {
             <div className="timeline__block">
               <div className="timeline__bullet"></div>
               <div className="timeline__header">
-                <h4 className="timeline__title">Learning Experience</h4>
+                <h4 className="timeline__title">Software Development Experience</h4>
               </div>
               <div className="timeline__desc">
                 <p>
-                  Dedicated to continuous learning and self-improvement, I’ve gained hands-on experience through personal projects, online courses, and real-world practice. I actively explore new technologies, refine my problem-solving skills, and apply what I learn to build efficient, user-centered web applications.
+                  My experience comes from building and developing real-world projects, including full-stack applications, e-commerce platforms, and backend systems. I work across frontend and backend development, implementing APIs, managing databases, integrating services, and building responsive user interfaces. I continuously refine my skills through hands-on development and practical problem-solving.
                 </p>
               </div>
             </div>
@@ -92,16 +194,6 @@ export function About() {
           </h2>
 
           <div className="timeline" data-animate-el>
-            <div className="timeline__block">
-              <div className="timeline__bullet"></div>
-              <div className="timeline__header">
-                <h4 className="timeline__title">Neweds High School</h4>
-                <h5 className="timeline__meta">Senior Secondary School</h5>
-                <p className="timeline__timeframe">(2017–2020)</p>
-              </div>
-              <div className="timeline__desc"></div>
-            </div>
-
             <div className="timeline__block">
               <div className="timeline__bullet"></div>
               <div className="timeline__header">

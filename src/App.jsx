@@ -59,7 +59,7 @@ export default function App() {
         duration: 800,
       }, '-=200')
       .add({
-        targets: ['.s-intro .text-pretitle', '.s-intro .text-huge-title'],
+        targets: ['.s-intro .text-pretitle', '.s-intro .text-huge-title', '.s-intro .intro-subtitle'],
         translateX: [100, 0],
         opacity: [0, 1],
         duration: 800,
